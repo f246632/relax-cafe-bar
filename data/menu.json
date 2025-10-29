@@ -1,0 +1,116 @@
+{
+  "categories": [
+    {
+      "name": "Cocktails",
+      "description": "Klassische und moderne Cocktails",
+      "items": [
+        {
+          "name": "Mojito",
+          "description": "Rum, Minze, Limette, Rohrzucker, Soda"
+        },
+        {
+          "name": "Caipirinha",
+          "description": "Cachaça, Limette, brauner Zucker"
+        },
+        {
+          "name": "Aperol Spritz",
+          "description": "Aperol, Prosecco, Soda"
+        },
+        {
+          "name": "Long Island Iced Tea",
+          "description": "Vodka, Rum, Gin, Tequila, Triple Sec, Cola"
+        },
+        {
+          "name": "Espresso Martini",
+          "description": "Vodka, Kaffeelikör, frischer Espresso"
+        }
+      ]
+    },
+    {
+      "name": "Bier / Beer",
+      "description": "Vom Fass und Flaschen",
+      "items": [
+        {
+          "name": "Berliner Pilsner (0.3L)",
+          "description": "Lokales Bier vom Fass"
+        },
+        {
+          "name": "Berliner Pilsner (0.5L)",
+          "description": "Lokales Bier vom Fass"
+        },
+        {
+          "name": "Craft Beer Selection",
+          "description": "Wechselnde Auswahl"
+        }
+      ]
+    },
+    {
+      "name": "Longdrinks",
+      "description": "Klassische Longdrinks",
+      "items": [
+        {
+          "name": "Gin Tonic",
+          "description": "Verschiedene Gin-Sorten verfügbar"
+        },
+        {
+          "name": "Vodka Lemon",
+          "description": "Vodka, Zitrone, Soda"
+        },
+        {
+          "name": "Cuba Libre",
+          "description": "Rum, Cola, Limette"
+        },
+        {
+          "name": "Whiskey Cola",
+          "description": "Whiskey, Cola"
+        }
+      ]
+    },
+    {
+      "name": "Alkoholfrei / Non-Alcoholic",
+      "description": "Erfrischende alkoholfreie Getränke",
+      "items": [
+        {
+          "name": "Soft Drinks",
+          "description": "Cola, Fanta, Sprite, Mineralwasser"
+        },
+        {
+          "name": "Säfte",
+          "description": "Orange, Apfel, verschiedene Sorten"
+        },
+        {
+          "name": "Kaffee",
+          "description": "Espresso, Cappuccino, Latte Macchiato"
+        }
+      ]
+    },
+    {
+      "name": "Snacks",
+      "description": "Kleine Speisen",
+      "items": [
+        {
+          "name": "Nachos",
+          "description": "Mit Käse und Salsa"
+        },
+        {
+          "name": "Chips",
+          "description": "Verschiedene Sorten"
+        },
+        {
+          "name": "Nüsse",
+          "description": "Gesalzene Erdnüsse, gemischte Nüsse"
+        }
+      ]
+    }
+  ],
+  "special_offers": [
+    "Happy Hour täglich",
+    "Live Fußball-Übertragungen",
+    "Bar Games verfügbar"
+  ],
+  "payment": {
+    "cash": true,
+    "card": false,
+    "note": "Barzahlung bevorzugt"
+  }
+}

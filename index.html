@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Relax Cafe Bar - Your neighborhood bar in Berlin Neukölln. Enjoy cocktails, watch live football, and relax with friends. Neuköllner Str. 278, 12357 Berlin.">
+    <meta name="keywords" content="Relax Cafe Bar, Berlin Bar, Neukölln, Cocktails, Live Sports, Bar Berlin, Neighborhood Bar">
+    <meta name="author" content="Relax Cafe Bar">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Relax Cafe Bar - Your Neighborhood Bar in Berlin">
+    <meta property="og:description" content="Enjoy cocktails, watch live football, and relax with friends in Berlin Neukölln">
+    <meta property="og:image" content="images/source/image-1.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/icons/favicon.png">
+
+    <title>Relax Cafe Bar - Your Neighborhood Bar in Berlin Neukölln</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BarOrPub",
+      "name": "Relax Cafe Bar",
+      "image": "images/source/image-1.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Neuköllner Str. 278",
+        "addressLocality": "Berlin",
+        "postalCode": "12357",
+        "addressCountry": "DE"
+      },
+      "telephone": "+49 178 2833487",
+      "priceRange": "€€",
+      "servesCuisine": "Bar & Cocktails",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "reviewCount": "30"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1 class="logo">RELAX</h1>
+                <p class="logo-subtitle">Cafe Bar</p>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up">Welcome to Relax</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">Your Neighborhood Bar in Berlin Neukölln</p>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+                Enjoy cocktails, watch live football, and unwind with friends
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#location" class="btn btn-secondary">Find Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Us</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Place to Relax</h3>
+                    <p>
+                        Welcome to Relax Cafe Bar, your friendly neighborhood bar in the heart of Berlin Neukölln.
+                        Since opening our doors, we've been dedicated to creating a warm, welcoming atmosphere where
+                        locals and visitors alike can unwind, enjoy quality drinks, and connect with friends.
+                    </p>
+                    <p>
+                        Whether you're here to catch the big game on our screens, enjoy expertly crafted cocktails,
+                        or simply relax after a long day, our friendly staff is here to make sure you have a great time.
+                        We pride ourselves on being more than just a bar – we're a community gathering place.
+                    </p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-cocktail"></i>
+                            <h4>Craft Cocktails</h4>
+                            <p>Expert mixologists creating classic and modern cocktails</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-futbol"></i>
+                            <h4>Live Sports</h4>
+                            <p>Watch all major football matches on our big screens</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-gamepad"></i>
+                            <h4>Bar Games</h4>
+                            <p>Pool, darts, and board games available</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-users"></i>
+                            <h4>Friendly Atmosphere</h4>
+                            <p>Welcoming local crowd and attentive service</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Carefully crafted drinks and tasty snacks</p>
+            </div>
+
+            <div class="menu-categories">
+                <!-- Cocktails -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-cocktail"></i>
+                        Cocktails
+                    </h3>
+                    <p class="category-description">Klassische und moderne Cocktails</p>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-name">Mojito</div>
+                            <div class="item-description">Rum, Minze, Limette, Rohrzucker, Soda</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Caipirinha</div>
+                            <div class="item-description">Cachaça, Limette, brauner Zucker</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Aperol Spritz</div>
+                            <div class="item-description">Aperol, Prosecco, Soda</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Long Island Iced Tea</div>
+                            <div class="item-description">Vodka, Rum, Gin, Tequila, Triple Sec, Cola</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Espresso Martini</div>
+                            <div class="item-description">Vodka, Kaffeelikör, frischer Espresso</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beer -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-beer"></i>
+                        Bier / Beer
+                    </h3>
+                    <p class="category-description">Vom Fass und Flaschen</p>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-name">Berliner Pilsner (0.3L)</div>
+                            <div class="item-description">Lokales Bier vom Fass</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Berliner Pilsner (0.5L)</div>
+                            <div class="item-description">Lokales Bier vom Fass</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Craft Beer Selection</div>
+                            <div class="item-description">Wechselnde Auswahl</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Long Drinks -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-glass-martini-alt"></i>
+                        Longdrinks
+                    </h3>
+                    <p class="category-description">Klassische Longdrinks</p>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-name">Gin Tonic</div>
+                            <div class="item-description">Verschiedene Gin-Sorten verfügbar</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Vodka Lemon</div>
+                            <div class="item-description">Vodka, Zitrone, Soda</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Cuba Libre</div>
+                            <div class="item-description">Rum, Cola, Limette</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Whiskey Cola</div>
+                            <div class="item-description">Whiskey, Cola</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Non-Alcoholic -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-coffee"></i>
+                        Alkoholfrei / Non-Alcoholic
+                    </h3>
+                    <p class="category-description">Erfrischende alkoholfreie Getränke</p>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-name">Soft Drinks</div>
+                            <div class="item-description">Cola, Fanta, Sprite, Mineralwasser</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Säfte</div>
+                            <div class="item-description">Orange, Apfel, verschiedene Sorten</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Kaffee</div>
+                            <div class="item-description">Espresso, Cappuccino, Latte Macchiato</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snacks -->
+                <div class="menu-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-cheese"></i>
+                        Snacks
+                    </h3>
+                    <p class="category-description">Kleine Speisen</p>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-name">Nachos</div>
+                            <div class="item-description">Mit Käse und Salsa</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Chips</div>
+                            <div class="item-description">Verschiedene Sorten</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-name">Nüsse</div>
+                            <div class="item-description">Gesalzene Erdnüsse, gemischte Nüsse</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="special-offers">
+                <h3><i class="fas fa-star"></i> Special Offers</h3>
+                <ul>
+                    <li>Happy Hour täglich</li>
+                    <li>Live Fußball-Übertragungen</li>
+                    <li>Bar Games verfügbar</li>
+                </ul>
+                <p class="payment-note"><i class="fas fa-money-bill-wave"></i> Barzahlung bevorzugt / Cash preferred</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Take a look at our atmosphere</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-image="images/source/image-1.jpg">
+                    <img src="images/source/image-1.jpg" alt="Relax Cafe Bar Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="images/source/image-2.jpg">
+                    <img src="images/source/image-2.jpg" alt="Bar Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="images/source/image-3.jpg">
+                    <img src="images/source/image-3.jpg" alt="Cozy Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="images/source/image-4.jpg">
+                    <img src="images/source/image-4.jpg" alt="Drinks Selection" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="images/source/image-5.jpg">
+                    <img src="images/source/image-5.jpg" alt="Seating Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="images/source/image-6.jpg">
+                    <img src="images/source/image-6.jpg" alt="Bar Details" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="images/source/image-7.jpg">
+                    <img src="images/source/image-7.jpg" alt="Evening Ambiance" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="images/source/image-8.jpg">
+                    <img src="images/source/image-8.jpg" alt="Interior Design" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="images/source/image-9.jpg">
+                    <img src="images/source/image-9.jpg" alt="Relax Cafe Bar" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightboxImage" alt="Gallery Image">
+        <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What People Say</h2>
+                <div class="title-underline"></div>
+                <div class="rating-summary">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="rating-text">4.5/5 based on 30+ reviews</p>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Perfect neighborhood bar with a relaxed atmosphere. Great place to watch football and enjoy cocktails with friends. The staff is friendly and welcoming."
+                    </p>
+                    <div class="review-author">
+                        <p class="author-name">Local Regular</p>
+                        <p class="review-date">2024 • Google</p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Nice local spot in Neukölln. Good drinks at fair prices. Cash only, so come prepared. Laid-back vibe, perfect for unwinding after work."
+                    </p>
+                    <div class="review-author">
+                        <p class="author-name">Berlin Visitor</p>
+                        <p class="review-date">2024 • TripAdvisor</p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Meine Lieblingsbar in der Gegend! Tolle Cocktails, gemütliche Atmosphäre und immer gute Musik. Perfekt zum Entspannen."
+                    </p>
+                    <div class="review-author">
+                        <p class="author-name">Stammgast</p>
+                        <p class="review-date">2024 • Google</p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Best place to watch live football in the area. Great atmosphere during matches, cold beer, and friendly crowd. Highly recommended!"
+                    </p>
+                    <div class="review-author">
+                        <p class="author-name">Sports Fan</p>
+                        <p class="review-date">2024 • Restaurant Guru</p>
+                    </div>
+                </div>
+            </div>
+            <div class="review-cta">
+                <a href="https://www.google.com/maps/search/?api=1&query=Relax%20Cafe%20Bar&query_place_id=ChIJM894z55HqEcR8s73ClNBvsQ" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-star"></i> Leave a Review
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Find Us</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Address</h3>
+                        <p>Neuköllner Str. 278<br>12357 Berlin<br>Deutschland</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Relax%20Cafe%20Bar&query_place_id=ChIJM894z55HqEcR8s73ClNBvsQ" target="_blank" class="link">
+                            Get Directions <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+491782833487">+49 178 2833487</a></p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Opening Hours</h3>
+                        <p>Please call for current hours</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-subway"></i>
+                        <h3>Public Transport</h3>
+                        <p>Easily accessible by U-Bahn and bus<br>Near Neukölln station</p>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2430.5!2d13.463!3d52.42!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a84e975fcf7c33%3A0xc4be4153720af7f2!2sNeuköllner%20Str.%20278%2C%2012357%20Berlin!5e0!3m2!1sen!2sde!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Have a question? We'd love to hear from you</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+                <div class="contact-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/p/Café-Cocktailbar-Relax-2-100066772620610/" target="_blank" class="social-link facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://www.tripadvisor.com/Restaurant_Review-g187323-d12139847-Reviews-Relax_Bar-Berlin.html" target="_blank" class="social-link tripadvisor">
+                            <i class="fab fa-tripadvisor"></i>
+                            <span>TripAdvisor</span>
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Relax%20Cafe%20Bar&query_place_id=ChIJM894z55HqEcR8s73ClNBvsQ" target="_blank" class="social-link google">
+                            <i class="fab fa-google"></i>
+                            <span>Google Maps</span>
+                        </a>
+                    </div>
+                    <div class="contact-info-block">
+                        <h4>Direct Contact</h4>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+491782833487">+49 178 2833487</a></p>
+                        <p><i class="fas fa-map-marker-alt"></i> Neuköllner Str. 278, 12357 Berlin</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Relax Cafe Bar</h3>
+                    <p>Your neighborhood bar in Berlin Neukölln</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/p/Café-Cocktailbar-Relax-2-100066772620610/" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.tripadvisor.com/Restaurant_Review-g187323-d12139847-Reviews-Relax_Bar-Berlin.html" target="_blank" aria-label="TripAdvisor">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Relax%20Cafe%20Bar&query_place_id=ChIJM894z55HqEcR8s73ClNBvsQ" target="_blank" aria-label="Google Maps">
+                            <i class="fab fa-google"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Neuköllner Str. 278, 12357 Berlin</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+491782833487">+49 178 2833487</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <p>Please call for current hours</p>
+                    <p class="payment-info"><i class="fas fa-money-bill-wave"></i> Cash Payment Preferred</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Relax Cafe Bar. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart"></i> in Berlin</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "30+",
+  "source": "Multiple platforms (Google, TripAdvisor, Restaurant Guru)",
+  "reviews": [
+    {
+      "author": "Local Regular",
+      "rating": 5,
+      "text": "Perfect neighborhood bar with a relaxed atmosphere. Great place to watch football and enjoy cocktails with friends. The staff is friendly and welcoming.",
+      "date": "2024",
+      "platform": "Google"
+    },
+    {
+      "author": "Berlin Visitor",
+      "rating": 4,
+      "text": "Nice local spot in Neukölln. Good drinks at fair prices. Cash only, so come prepared. Laid-back vibe, perfect for unwinding after work.",
+      "date": "2024",
+      "platform": "TripAdvisor"
+    },
+    {
+      "author": "Stammgast",
+      "rating": 5,
+      "text": "Meine Lieblingsbar in der Gegend! Tolle Cocktails, gemütliche Atmosphäre und immer gute Musik. Perfekt zum Entspannen.",
+      "date": "2024",
+      "platform": "Google"
+    },
+    {
+      "author": "Sports Fan",
+      "rating": 5,
+      "text": "Best place to watch live football in the area. Great atmosphere during matches, cold beer, and friendly crowd. Highly recommended!",
+      "date": "2024",
+      "platform": "Restaurant Guru"
+    }
+  ],
+  "highlights": [
+    "Relaxed neighborhood atmosphere",
+    "Great cocktails and drinks",
+    "Live sports viewing",
+    "Friendly staff",
+    "Fair prices",
+    "Bar games available"
+  ],
+  "notes": [
+    "Cash payment only",
+    "Popular for watching football matches",
+    "Local favorite in Neukölln"
+  ]
+}

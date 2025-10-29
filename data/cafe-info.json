@@ -1,0 +1,30 @@
+{
+  "name": "Relax Cafe Bar",
+  "category": "Bar",
+  "address": {
+    "street": "Neuköllner Str. 278",
+    "city": "Berlin",
+    "postalCode": "12357",
+    "country": "Deutschland"
+  },
+  "contact": {
+    "phone": "+49 178 2833487",
+    "phoneFormatted": "+49 178 2833487",
+    "email": "",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Relax%20Cafe%20Bar&query_place_id=ChIJM894z55HqEcR8s73ClNBvsQ"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/p/Café-Cocktailbar-Relax-2-100066772620610/",
+    "instagram": "",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187323-d12139847-Reviews-Relax_Bar-Berlin.html"
+  },
+  "description": "Your neighborhood bar to relax - enjoy cocktails, watch live football, and play games with friends in a laid-back atmosphere.",
+  "features": [
+    "Cocktails & Drinks",
+    "Live Sports",
+    "Bar Games",
+    "Casual Atmosphere",
+    "Local Neighborhood Bar",
+    "Cash Payment"
+  ]
+}
